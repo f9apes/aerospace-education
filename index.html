@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aero.edu - Master Aerospace Engineering</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="space-bg">
+        <div class="stars"></div>
+        <div class="planets"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>Aero.edu</span>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" data-section="dashboard">Dashboard</button>
+                <button class="nav-btn" data-section="fundamentals">Fundamentals</button>
+                <button class="nav-btn" data-section="physics">Physics</button>
+                <button class="nav-btn" data-section="math">Mathematics</button>
+                <button class="nav-btn" data-section="history">History</button>
+                <button class="nav-btn" data-section="simulations">Simulations</button>
+                <button class="nav-btn" data-section="careers">Careers</button>
+            </nav>
+            <div class="user-stats">
+                <div class="xp-bar">
+                    <span>Level 5</span>
+                    <div class="xp-fill" style="width: 60%"></div>
+                    <span>1,240 XP</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h1 class="hero-title">Master Aerospace Engineering</h1>
+                    <p class="hero-subtitle">From basic flight principles to advanced orbital mechanics</p>
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>50+ Lessons</span>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-flask"></i>
+                            <span>20+ Simulations</span>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-trophy"></i>
+                            <span>100+ Badges</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="progress-card">
+                        <h3>Your Progress</h3>
+                        <div class="progress-item">
+                            <span>Aerodynamics Basics</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-item">
+                            <span>Orbital Mechanics</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                            <span>45%</span>
+                        </div>
+                        <div class="progress-item">
+                            <span>Propulsion Systems</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%"></div>
+                            </div>
+                            <span>30%</span>
+                        </div>
+                    </div>
+
+                    <div class="badges-card">
+                        <h3>Recent Badges</h3>
+                        <div class="badge-grid">
+                            <div class="badge earned">
+                                <i class="fas fa-plane"></i>
+                                <span>Flight Master</span>
+                            </div>
+                            <div class="badge earned">
+                                <i class="fas fa-satellite"></i>
+                                <span>Orbital Expert</span>
+                            </div>
+                            <div class="badge locked">
+                                <i class="fas fa-space-shuttle"></i>
+                                <span>Rocket Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="missions-card">
+                        <h3>Active Missions</h3>
+                        <div class="mission-item">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <h4>Design Your First Rocket</h4>
+                                <p>Build a rocket capable of reaching 10km altitude</p>
+                                <div class="mission-progress">60% Complete</div>
+                            </div>
+                        </div>
+                        <div class="mission-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4>Master Orbital Mechanics</h4>
+                                <p>Complete 5 orbital calculation challenges</p>
+                                <div class="mission-progress">20% Complete</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fundamentals Section -->
+        <section id="fundamentals" class="section">
+            <div class="container">
+                <h2 class="section-title">Aerospace Fundamentals</h2>
+                <div class="fundamentals-grid">
+                    <div class="concept-card" data-concept="aerodynamics">
+                        <div class="card-header">
+                            <i class="fas fa-wind"></i>
+                            <h3>Aerodynamics</h3>
+                        </div>
+                        <p>Understanding how air flows around objects and creates lift, drag, and thrust forces.</p>
+                        <div class="concept-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                            <span>12/16 lessons</span>
+                        </div>
+                    </div>
+
+                    <div class="concept-card" data-concept="propulsion">
+                        <div class="card-header">
+                            <i class="fas fa-fire"></i>
+                            <h3>Propulsion Systems</h3>
+                        </div>
+                        <p>Explore different types of engines: jet, rocket, and propeller systems.</p>
+                        <div class="concept-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%"></div>
+                            </div>
+                            <span>6/15 lessons</span>
+                        </div>
+                    </div>
+
+                    <div class="concept-card" data-concept="structures">
+                        <div class="card-header">
+                            <i class="fas fa-cog"></i>
+                            <h3>Aircraft Structures</h3>
+                        </div>
+                        <p>Learn about materials, design principles, and structural integrity in aerospace.</p>
+                        <div class="concept-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 55%"></div>
+                            </div>
+                            <span>8/14 lessons</span>
+                        </div>
+                    </div>
+
+                    <div class="concept-card" data-concept="navigation">
+                        <div class="card-header">
+                            <i class="fas fa-compass"></i>
+                            <h3>Navigation & Control</h3>
+                        </div>
+                        <p>Modern navigation systems, autopilots, and flight control mechanisms.</p>
+                        <div class="concept-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 20%"></div>
+                            </div>
+                            <span>3/18 lessons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detailed-content" id="concept-detail">
+                    <!-- Dynamic content will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Physics Section -->
+        <section id="physics" class="section">
+            <div class="container">
+                <h2 class="section-title">Physics in Action</h2>
+                <div class="physics-tabs">
+                    <button class="tab-btn active" data-tab="forces">Forces of Flight</button>
+                    <button class="tab-btn" data-tab="orbital">Orbital Mechanics</button>
+                    <button class="tab-btn" data-tab="thermodynamics">Thermodynamics</button>
+                    <button class="tab-btn" data-tab="experiments">Interactive Labs</button>
+                </div>
+
+                <div class="tab-content active" id="forces">
+                    <div class="forces-demo">
+                        <h3>The Four Forces of Flight</h3>
+                        <div class="airplane-demo">
+                            <div class="airplane">
+                                <div class="force-vector lift">
+                                    <div class="arrow"></div>
+                                    <span>Lift</span>
+                                </div>
+                                <div class="force-vector weight">
+                                    <div class="arrow"></div>
+                                    <span>Weight</span>
+                                </div>
+                                <div class="force-vector thrust">
+                                    <div class="arrow"></div>
+                                    <span>Thrust</span>
+                                </div>
+                                <div class="force-vector drag">
+                                    <div class="arrow"></div>
+                                    <span>Drag</span>
+                                </div>
+                                <img src="https://images.pexels.com/photos/723240/pexels-photo-723240.jpeg" alt="Aircraft" />
+                            </div>
+                        </div>
+                        <div class="force-controls">
+                            <div class="slider-group">
+                                <label>Airspeed:</label>
+                                <input type="range" id="airspeed" min="0" max="300" value="150">
+                                <span id="airspeed-value">150 knots</span>
+                            </div>
+                            <div class="slider-group">
+                                <label>Angle of Attack:</label>
+                                <input type="range" id="aoa" min="-10" max="20" value="5">
+                                <span id="aoa-value">5°</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="orbital">
+                    <div class="orbital-demo">
+                        <h3>Orbital Mechanics Simulator</h3>
+                        <div class="orbit-container">
+                            <div class="earth"></div>
+                            <div class="satellite" id="satellite"></div>
+                            <div class="orbit-path"></div>
+                        </div>
+                        <div class="orbital-controls">
+                            <button id="launch-satellite">Launch Satellite</button>
+                            <button id="adjust-orbit">Adjust Orbit</button>
+                            <div class="orbital-data">
+                                <div>Altitude: <span id="altitude">400 km</span></div>
+                                <div>Velocity: <span id="velocity">7.66 km/s</span></div>
+                                <div>Period: <span id="period">92.7 min</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="thermodynamics">
+                    <div class="thermo-demo">
+                        <h3>Jet Engine Thermodynamics</h3>
+                        <div class="engine-diagram">
+                            <div class="engine-stage" data-stage="intake">
+                                <h4>Intake</h4>
+                                <div class="stage-data">
+                                    <span>Pressure: 1.0 atm</span>
+                                    <span>Temperature: 288K</span>
+                                </div>
+                            </div>
+                            <div class="engine-stage" data-stage="compression">
+                                <h4>Compression</h4>
+                                <div class="stage-data">
+                                    <span>Pressure: 15.0 atm</span>
+                                    <span>Temperature: 650K</span>
+                                </div>
+                            </div>
+                            <div class="engine-stage" data-stage="combustion">
+                                <h4>Combustion</h4>
+                                <div class="stage-data">
+                                    <span>Pressure: 14.5 atm</span>
+                                    <span>Temperature: 1400K</span>
+                                </div>
+                            </div>
+                            <div class="engine-stage" data-stage="exhaust">
+                                <h4>Exhaust</h4>
+                                <div class="stage-data">
+                                    <span>Pressure: 2.0 atm</span>
+                                    <span>Temperature: 900K</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="experiments">
+                    <div class="experiments-grid">
+                        <div class="experiment-card">
+                            <h4>Bernoulli's Principle</h4>
+                            <div class="experiment-visual">
+                                <div class="airflow-demo"></div>
+                            </div>
+                            <button class="experiment-btn">Run Experiment</button>
+                        </div>
+                        <div class="experiment-card">
+                            <h4>Rocket Nozzle Design</h4>
+                            <div class="experiment-visual">
+                                <div class="nozzle-demo"></div>
+                            </div>
+                            <button class="experiment-btn">Design Nozzle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mathematics Section -->
+        <section id="math" class="section">
+            <div class="container">
+                <h2 class="section-title">Aerospace Mathematics</h2>
+                <div class="math-categories">
+                    <div class="math-card">
+                        <h3>Flight Calculations</h3>
+                        <div class="calculator-container">
+                            <div class="calc-input">
+                                <label>Weight (lbs):</label>
+                                <input type="number" id="weight" value="150000">
+                            </div>
+                            <div class="calc-input">
+                                <label>Wing Area (sq ft):</label>
+                                <input type="number" id="wingArea" value="2500">
+                            </div>
+                            <div class="calc-input">
+                                <label>Airspeed (knots):</label>
+                                <input type="number" id="calcAirspeed" value="250">
+                            </div>
+                            <button id="calc-lift">Calculate Lift Required</button>
+                            <div class="calc-result" id="liftResult"></div>
+                        </div>
+                    </div>
+
+                    <div class="math-card">
+                        <h3>Orbital Calculations</h3>
+                        <div class="calculator-container">
+                            <div class="calc-input">
+                                <label>Altitude (km):</label>
+                                <input type="number" id="orbitAlt" value="400">
+                            </div>
+                            <button id="calc-orbit">Calculate Orbital Velocity</button>
+                            <div class="calc-result" id="orbitResult"></div>
+                        </div>
+                    </div>
+
+                    <div class="math-card">
+                        <h3>Rocket Equations</h3>
+                        <div class="calculator-container">
+                            <div class="calc-input">
+                                <label>Initial Mass (kg):</label>
+                                <input type="number" id="initialMass" value="50000">
+                            </div>
+                            <div class="calc-input">
+                                <label>Final Mass (kg):</label>
+                                <input type="number" id="finalMass" value="5000">
+                            </div>
+                            <div class="calc-input">
+                                <label>Exhaust Velocity (m/s):</label>
+                                <input type="number" id="exhaustVel" value="3000">
+                            </div>
+                            <button id="calc-deltav">Calculate Delta-V</button>
+                            <div class="calc-result" id="deltavResult"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section id="history" class="section">
+            <div class="container">
+                <h2 class="section-title">Aerospace History Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">1903</div>
+                        <div class="timeline-content">
+                            <h3>Wright Brothers First Flight</h3>
+                            <p>The first powered, sustained flight by Orville and Wilbur Wright at Kitty Hawk.</p>
+                            <img src="https://images.pexels.com/photos/1098365/pexels-photo-1098365.jpeg" alt="Early aviation" />
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1957</div>
+                        <div class="timeline-content">
+                            <h3>Sputnik 1 Launch</h3>
+                            <p>The Soviet Union launches the first artificial satellite, beginning the Space Age.</p>
+                            <img src="https://images.pexels.com/photos/586056/pexels-photo-586056.jpeg" alt="Satellite" />
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1969</div>
+                        <div class="timeline-content">
+                            <h3>Moon Landing</h3>
+                            <p>Apollo 11 successfully lands humans on the Moon for the first time.</p>
+                            <img src="https://images.pexels.com/photos/586063/pexels-photo-586063.jpeg" alt="Moon landing" />
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-content">
+                            <h3>Commercial Space Flight</h3>
+                            <p>SpaceX successfully launches astronauts to the International Space Station.</p>
+                            <img src="https://images.pexels.com/photos/586030/pexels-photo-586030.jpeg" alt="Modern rocket" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulations Section -->
+        <section id="simulations" class="section">
+            <div class="container">
+                <h2 class="section-title">Interactive Simulations</h2>
+                <div class="simulations-grid">
+                    <div class="sim-card">
+                        <h3>Rocket Builder</h3>
+                        <div class="rocket-builder">
+                            <div class="rocket-preview" id="rocketPreview">
+                                <div class="rocket-stage stage-payload">Payload</div>
+                                <div class="rocket-stage stage-upper">Upper Stage</div>
+                                <div class="rocket-stage stage-main">Main Stage</div>
+                                <div class="rocket-stage stage-boosters">Boosters</div>
+                            </div>
+                            <div class="rocket-controls">
+                                <div class="control-group">
+                                    <label>Payload Mass (kg):</label>
+                                    <input type="range" id="payloadMass" min="100" max="10000" value="5000">
+                                    <span id="payloadValue">5000</span>
+                                </div>
+                                <div class="control-group">
+                                    <label>Fuel Amount (tons):</label>
+                                    <input type="range" id="fuelAmount" min="10" max="500" value="250">
+                                    <span id="fuelValue">250</span>
+                                </div>
+                                <button id="launchRocket">Launch Rocket</button>
+                                <div class="launch-stats" id="launchStats"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sim-card">
+                        <h3>Flight Simulator</h3>
+                        <div class="flight-sim">
+                            <div class="cockpit-view">
+                                <div class="horizon"></div>
+                                <div class="aircraft-indicator"></div>
+                                <div class="altitude-indicator">
+                                    <span>Altitude: <span id="simAltitude">10000</span> ft</span>
+                                </div>
+                                <div class="speed-indicator">
+                                    <span>Speed: <span id="simSpeed">250</span> knots</span>
+                                </div>
+                            </div>
+                            <div class="flight-controls">
+                                <button id="takeoff">Take Off</button>
+                                <button id="climb">Climb</button>
+                                <button id="descend">Descend</button>
+                                <button id="land">Land</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Careers Section -->
+        <section id="careers" class="section">
+            <div class="container">
+                <h2 class="section-title">Aerospace Careers</h2>
+                <div class="careers-grid">
+                    <div class="career-card">
+                        <i class="fas fa-user-astronaut"></i>
+                        <h3>Astronaut</h3>
+                        <p>Explore space, conduct research, and push the boundaries of human exploration.</p>
+                        <div class="career-stats">
+                            <span>Salary: $104,000 - $161,000</span>
+                            <span>Education: Advanced degree + flight experience</span>
+                        </div>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-drafting-compass"></i>
+                        <h3>Aerospace Engineer</h3>
+                        <p>Design and develop aircraft, spacecraft, and propulsion systems.</p>
+                        <div class="career-stats">
+                            <span>Salary: $85,000 - $165,000</span>
+                            <span>Education: Bachelor's in Aerospace Engineering</span>
+                        </div>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-satellite-dish"></i>
+                        <h3>Mission Control</h3>
+                        <p>Monitor and control spacecraft operations from ground-based facilities.</p>
+                        <div class="career-stats">
+                            <span>Salary: $75,000 - $130,000</span>
+                            <span>Education: Engineering or Physics degree</span>
+                        </div>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-plane"></i>
+                        <h3>Test Pilot</h3>
+                        <p>Test new aircraft and evaluate their performance and safety.</p>
+                        <div class="career-stats">
+                            <span>Salary: $90,000 - $200,000</span>
+                            <span>Education: Military or civilian flight training</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-paths">
+                    <h3>Educational Pathways</h3>
+                    <div class="path-timeline">
+                        <div class="path-step">
+                            <h4>High School</h4>
+                            <p>Focus on STEM subjects: Physics, Chemistry, Advanced Mathematics</p>
+                        </div>
+                        <div class="path-step">
+                            <h4>Bachelor's Degree</h4>
+                            <p>Aerospace Engineering, Mechanical Engineering, or Physics</p>
+                        </div>
+                        <div class="path-step">
+                            <h4>Advanced Degrees</h4>
+                            <p>Master's or PhD for research and specialized positions</p>
+                        </div>
+                        <div class="path-step">
+                            <h4>Professional Experience</h4>
+                            <p>Internships, co-ops, and entry-level engineering positions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Glossary Modal -->
+    <div class="modal" id="glossaryModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="glossaryTerm"></h3>
+            <p id="glossaryDefinition"></p>
+        </div>
+    </div>
+
+    <!-- Achievement Notification -->
+    <div class="achievement-notification" id="achievementNotif">
+        <i class="fas fa-trophy"></i>
+        <div>
+            <h4 id="achievementTitle">Achievement Unlocked!</h4>
+            <p id="achievementDesc">You've earned a new badge!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
